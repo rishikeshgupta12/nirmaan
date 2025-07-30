@@ -1,0 +1,21 @@
+{
+  "name": "nirmaan-marketplace",
+  "version": "1.0.0",
+  "description": "Comprehensive construction marketplace connecting homeowners, contractors, and workers",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run backend:dev\" \"npm run mobile:start\"",
+    "backend:dev": "cd backend && npm run dev",
+    "backend:install": "cd backend && npm install",
+    "mobile:start": "cd mobile && npm start",
+    "mobile:install": "cd mobile && npm install",
+    "install-all": "npm run backend:install && npm run mobile:install",
+    "setup": "npm install && npm run install-all"
+  },
+  "keywords": ["construction", "marketplace", "react-native", "nodejs", "contractors", "workers"],
+  "author": "Nirmaan Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  }
+}
